@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://pradeepmurugesan.dev"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=flat-square&logo=googlechrome&logoColor=34d3c1" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/mpradeep-dev/"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=flat-square&labelColor=0d1117&color=0d1117" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/mpradeep-dev/"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzBBNjZDMiIgZD0iTTIwLjQ1IDIwLjQ1aC0zLjU2di01LjU3YzAtMS4zMy0uMDMtMy4wNC0xLjg1LTMuMDQtMS44NiAwLTIuMTQgMS40NS0yLjE0IDIuOTR2NS42N0g5LjM1VjloMy40MXYxLjU2aC4wNWMuNDgtLjkgMS42NC0xLjg1IDMuMzctMS44NSAzLjYgMCA0LjI3IDIuMzcgNC4yNyA1LjQ2djYuMjh6TTUuMzQgNy40M2EyLjA2IDIuMDYgMCAxIDEgMC00LjEzIDIuMDYgMi4wNiAwIDAgMSAwIDQuMTN6TTcuMTIgMjAuNDVIMy41NlY5aDMuNTZ2MTEuNDV6Ii8%2BPC9zdmc%2B" alt="LinkedIn" /></a>
   <a href="mailto:pradeepmurugesan.dev@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email" /></a>
   <a href="https://github.com/Mpradeep-dev"><img src="https://img.shields.io/badge/GitHub-0d1117?style=flat-square&logo=github&logoColor=f4f6f8" alt="GitHub" /></a>
 </p>
@@ -77,22 +77,16 @@ Reach me at **pradeepmurugesan.dev@gmail.com**.
 
 ## Featured projects
 
-| Project | What it does |
-| --- | --- |
-| [**Auto_Label_Flow**](https://github.com/Mpradeep-dev/Auto_Label_Flow) | Human-in-the-loop CV platform for automated annotation, dataset versioning, model training and evaluation. |
-| [**wound_care-wound-service**](https://github.com/solnae-tech/wound_care-wound-service) | Core medical-domain service: wound records, images and time-series healing progress, fed by CV outputs. |
-| [**EstimaX-AI**](https://github.com/Mpradeep-dev/EstimaX-AI) | Blueprint quantity-takeoff from architectural drawings with YOLO + OpenCV, FastAPI microservices and Modal inference workers. |
-| [**FAQ-bot**](https://github.com/Mpradeep-dev/FAQ-bot) | CPU-friendly FAQ chatbot backend on FastAPI, Qdrant and Sentence Transformers, with no heavy LLM framework. |
-| [**AI_Trainer**](https://github.com/Mpradeep-dev/AI_Trainer) | Real-time AI gym coach using YOLO-Pose for form estimation and instant visual feedback. |
-| [**drowsiness-detection**](https://github.com/Mpradeep-dev/drowsiness-detection) | Real-time drowsiness alerts from eye-blink patterns and facial landmarks. |
+- [**Auto_Label_Flow**](https://github.com/Mpradeep-dev/Auto_Label_Flow) &nbsp;·&nbsp; Human-in-the-loop CV platform for automated annotation, dataset versioning, model training and evaluation.
+- [**wound_care-wound-service**](https://github.com/solnae-tech/wound_care-wound-service) &nbsp;·&nbsp; Core medical-domain service: wound records, images and time-series healing progress, fed by CV outputs.
+- [**EstimaX-AI**](https://github.com/Mpradeep-dev/EstimaX-AI) &nbsp;·&nbsp; Blueprint quantity-takeoff from architectural drawings with YOLO + OpenCV, FastAPI microservices and Modal inference workers.
+- [**FAQ-bot**](https://github.com/Mpradeep-dev/FAQ-bot) &nbsp;·&nbsp; CPU-friendly FAQ chatbot backend on FastAPI, Qdrant and Sentence Transformers, with no heavy LLM framework.
+- [**AI_Trainer**](https://github.com/Mpradeep-dev/AI_Trainer) &nbsp;·&nbsp; Real-time AI gym coach using YOLO-Pose for form estimation and instant visual feedback.
+- [**drowsiness-detection**](https://github.com/Mpradeep-dev/drowsiness-detection) &nbsp;·&nbsp; Real-time drowsiness alerts from eye-blink patterns and facial landmarks.
 
 <br/>
 
 ## Activity
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Mpradeep-dev&hide_border=true&background=0d1117&stroke=1b2430&ring=34d3c1&fire=34d3c1&currStreakLabel=34d3c1&sideLabels=8b98a5&dates=8b98a5&currStreakNum=f4f6f8&sideNums=f4f6f8&excludeDaysLabel=8b98a5" alt="Contribution streak" />
-</p>
 
 <p align="center">
   <picture>
