@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://pradeepmurugesan.dev"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=flat-square&logo=googlechrome&logoColor=34d3c1" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/mpradeep-dev/"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=flat-square&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/mpradeep-dev/"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=flat-square&labelColor=0d1117&color=0d1117" alt="LinkedIn" /></a>
   <a href="mailto:pradeepmurugesan.dev@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email" /></a>
   <a href="https://github.com/Mpradeep-dev"><img src="https://img.shields.io/badge/GitHub-0d1117?style=flat-square&logo=github&logoColor=f4f6f8" alt="GitHub" /></a>
 </p>
@@ -48,7 +48,7 @@ Reach me at **pradeepmurugesan.dev@gmail.com**.
 <p>
   <img src="https://img.shields.io/badge/LangChain-0d1117?style=flat-square&logo=langchain&logoColor=f4f6f8" alt="LangChain" />
   <img src="https://img.shields.io/badge/Qdrant-0d1117?style=flat-square&logo=qdrant&logoColor=DC244C" alt="Qdrant" />
-  <img src="https://img.shields.io/badge/Pinecone-0d1117?style=flat-square&logo=pinecone&logoColor=f4f6f8" alt="Pinecone" />
+  <img src="https://img.shields.io/badge/Pinecone-0d1117?style=flat-square" alt="Pinecone" />
   <img src="https://img.shields.io/badge/Ollama-0d1117?style=flat-square&logo=ollama&logoColor=f4f6f8" alt="Ollama" />
   <img src="https://img.shields.io/badge/vLLM-0d1117?style=flat-square&logo=v&logoColor=FD4F00" alt="vLLM" />
 </p>
