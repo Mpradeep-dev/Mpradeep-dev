@@ -26,6 +26,14 @@ pipelines and the scalable FastAPI microservices that serve them in production.
 - **GenAI** &nbsp;·&nbsp; retrieval pipelines, vector search, local and hosted LLM serving
 - **Backend** &nbsp;·&nbsp; FastAPI services, queues and caching, containerised deploys
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/pipeline-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/pipeline-light.svg" />
+    <img alt="Pipeline: capture, detect and track, retrieve and reason, serve" width="100%" src="assets/pipeline-dark.svg" />
+  </picture>
+</p>
+
 Reach me at **pradeepmurugesan.dev@gmail.com**.
 
 <br/>
@@ -77,12 +85,12 @@ Reach me at **pradeepmurugesan.dev@gmail.com**.
 
 ## Featured projects
 
-- [**Auto_Label_Flow**](https://github.com/Mpradeep-dev/Auto_Label_Flow) &nbsp;·&nbsp; Human-in-the-loop CV platform for automated annotation, dataset versioning, model training and evaluation.
-- [**wound_care-wound-service**](https://github.com/solnae-tech/wound_care-wound-service) &nbsp;·&nbsp; Core medical-domain service: wound records, images and time-series healing progress, fed by CV outputs.
-- [**EstimaX-AI**](https://github.com/Mpradeep-dev/EstimaX-AI) &nbsp;·&nbsp; Blueprint quantity-takeoff from architectural drawings with YOLO + OpenCV, FastAPI microservices and Modal inference workers.
-- [**FAQ-bot**](https://github.com/Mpradeep-dev/FAQ-bot) &nbsp;·&nbsp; CPU-friendly FAQ chatbot backend on FastAPI, Qdrant and Sentence Transformers, with no heavy LLM framework.
-- [**AI_Trainer**](https://github.com/Mpradeep-dev/AI_Trainer) &nbsp;·&nbsp; Real-time AI gym coach using YOLO-Pose for form estimation and instant visual feedback.
-- [**drowsiness-detection**](https://github.com/Mpradeep-dev/drowsiness-detection) &nbsp;·&nbsp; Real-time drowsiness alerts from eye-blink patterns and facial landmarks.
+- `VISION` [**Auto_Label_Flow**](https://github.com/Mpradeep-dev/Auto_Label_Flow) &nbsp;·&nbsp; Human-in-the-loop CV platform for automated annotation, dataset versioning, model training and evaluation.
+- `BACKEND` [**wound_care-wound-service**](https://github.com/solnae-tech/wound_care-wound-service) &nbsp;·&nbsp; Core medical-domain service: wound records, images and time-series healing progress, fed by CV outputs.
+- `VISION` [**EstimaX-AI**](https://github.com/Mpradeep-dev/EstimaX-AI) &nbsp;·&nbsp; Blueprint quantity-takeoff from architectural drawings with YOLO + OpenCV, FastAPI microservices and Modal inference workers.
+- `GENAI` [**FAQ-bot**](https://github.com/Mpradeep-dev/FAQ-bot) &nbsp;·&nbsp; CPU-friendly FAQ chatbot backend on FastAPI, Qdrant and Sentence Transformers, with no heavy LLM framework.
+- `VISION` [**AI_Trainer**](https://github.com/Mpradeep-dev/AI_Trainer) &nbsp;·&nbsp; Real-time AI gym coach using YOLO-Pose for form estimation and instant visual feedback.
+- `VISION` [**drowsiness-detection**](https://github.com/Mpradeep-dev/drowsiness-detection) &nbsp;·&nbsp; Real-time drowsiness alerts from eye-blink patterns and facial landmarks.
 
 <br/>
 
