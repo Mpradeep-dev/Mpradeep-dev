@@ -77,60 +77,21 @@ Reach me at **pradeepmurugesan.dev@gmail.com**.
 
 ## Featured projects
 
-<table>
-  <tr>
-    <td width="50%">
-      <a href="https://github.com/Mpradeep-dev/Auto_Label_Flow">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Mpradeep-dev&repo=Auto_Label_Flow&hide_border=true&bg_color=0d1117&title_color=34d3c1&icon_color=34d3c1&text_color=8b98a5&border_color=1b2430" alt="Auto_Label_Flow" />
-      </a>
-    </td>
-    <td width="50%">
-      <a href="https://github.com/solnae-tech/wound_care-wound-service">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=solnae-tech&repo=wound_care-wound-service&hide_border=true&bg_color=0d1117&title_color=34d3c1&icon_color=34d3c1&text_color=8b98a5&border_color=1b2430" alt="wound_care-wound-service" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <a href="https://github.com/Mpradeep-dev/EstimaX-AI">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Mpradeep-dev&repo=EstimaX-AI&hide_border=true&bg_color=0d1117&title_color=34d3c1&icon_color=34d3c1&text_color=8b98a5&border_color=1b2430" alt="EstimaX-AI" />
-      </a>
-    </td>
-    <td width="50%">
-      <a href="https://github.com/Mpradeep-dev/FAQ-bot">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Mpradeep-dev&repo=FAQ-bot&hide_border=true&bg_color=0d1117&title_color=34d3c1&icon_color=34d3c1&text_color=8b98a5&border_color=1b2430" alt="FAQ-bot" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <a href="https://github.com/Mpradeep-dev/AI_Trainer">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Mpradeep-dev&repo=AI_Trainer&hide_border=true&bg_color=0d1117&title_color=34d3c1&icon_color=34d3c1&text_color=8b98a5&border_color=1b2430" alt="AI_Trainer" />
-      </a>
-    </td>
-    <td width="50%">
-      <a href="https://github.com/Mpradeep-dev/drowsiness-detection">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Mpradeep-dev&repo=drowsiness-detection&hide_border=true&bg_color=0d1117&title_color=34d3c1&icon_color=34d3c1&text_color=8b98a5&border_color=1b2430" alt="drowsiness-detection" />
-      </a>
-    </td>
-  </tr>
-</table>
+| Project | What it does |
+| --- | --- |
+| [**Auto_Label_Flow**](https://github.com/Mpradeep-dev/Auto_Label_Flow) | Human-in-the-loop CV platform for automated annotation, dataset versioning, model training and evaluation. |
+| [**wound_care-wound-service**](https://github.com/solnae-tech/wound_care-wound-service) | Core medical-domain service: wound records, images and time-series healing progress, fed by CV outputs. |
+| [**EstimaX-AI**](https://github.com/Mpradeep-dev/EstimaX-AI) | Blueprint quantity-takeoff from architectural drawings with YOLO + OpenCV, FastAPI microservices and Modal inference workers. |
+| [**FAQ-bot**](https://github.com/Mpradeep-dev/FAQ-bot) | CPU-friendly FAQ chatbot backend on FastAPI, Qdrant and Sentence Transformers, with no heavy LLM framework. |
+| [**AI_Trainer**](https://github.com/Mpradeep-dev/AI_Trainer) | Real-time AI gym coach using YOLO-Pose for form estimation and instant visual feedback. |
+| [**drowsiness-detection**](https://github.com/Mpradeep-dev/drowsiness-detection) | Real-time drowsiness alerts from eye-blink patterns and facial landmarks. |
 
 <br/>
 
 ## Activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Mpradeep-dev&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=34d3c1&icon_color=34d3c1&text_color=8b98a5&border_color=1b2430" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mpradeep-dev&layout=compact&langs_count=8&hide_border=true&bg_color=0d1117&title_color=34d3c1&text_color=8b98a5&border_color=1b2430" alt="Top languages" />
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com/?user=Mpradeep-dev&hide_border=true&background=0d1117&stroke=1b2430&ring=34d3c1&fire=34d3c1&currStreakLabel=34d3c1&sideLabels=8b98a5&dates=8b98a5&currStreakNum=f4f6f8&sideNums=f4f6f8&excludeDaysLabel=8b98a5" alt="Contribution streak" />
-</p>
-
-<p align="center">
-  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Mpradeep-dev&hide_border=true&bg_color=0d1117&color=f4f6f8&line=34d3c1&point=f4f6f8&area=true&area_color=34d3c1&title_color=34d3c1" alt="Contribution activity graph" />
 </p>
 
 <p align="center">
